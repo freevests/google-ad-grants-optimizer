@@ -1,0 +1,29 @@
+{
+  "skill_name": "google-ad-grants-optimizer",
+  "evals": [
+    {
+      "id": 0,
+      "name": "diagnose-no-impressions",
+      "prompt": "Our nonprofit's Google Ad Grants account barely gets any impressions and isn't spending. Can you figure out what's likely wrong and how to fix it?",
+      "expected_output": "Audit-first diagnosis that leads with conversion-tracking problems (vanity/missing primary conversion starving Maximize Conversions) and broken 404 landing pages, then CTR/keywords/structure. Should set realistic expectations and give concrete fixes.",
+      "files": [],
+      "assertions": []
+    },
+    {
+      "id": 1,
+      "name": "setup-new-grant",
+      "prompt": "We just got approved for the $10,000/month Google Ad Grant for our animal rescue in Denver. How do we set it up to actually drive adoptions, and what rules must we follow?",
+      "expected_output": "Covers the compliance rules (5% CTR, $2 cap waived by Maximize Conversions, no single-word/generic keywords, structure minimums, conversion tracking), sets expectations (Search-only, not SEO), and gives a concrete setup plan with conversion tracking and intent-themed campaigns/geo (Denver).",
+      "files": [],
+      "assertions": []
+    },
+    {
+      "id": 2,
+      "name": "api-audit-script",
+      "prompt": "Write me a Python script to audit our charity's Google Ads grant account through the API.",
+      "expected_output": "Uses the official google-ads Python library, read-only audit (conversions/landing URLs/CTR/keywords), and surfaces the key pitfalls (developer token Basic access, login_customer_id digits-only, micros, GA4 import is UI-only). Ideally reuses/points to the bundled account_audit.py.",
+      "files": [],
+      "assertions": []
+    }
+  ]
+}
